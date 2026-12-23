@@ -38,7 +38,7 @@ it remembers your last board and bot in `~/.xoxo`.
 you need a c compiler, on macos or linux:
 
 ```sh
-git clone https://github.com/5oscow/xoxo && cd xoxo && make install
+git clone https://github.com/daysofmri/xoxo && cd xoxo && make install
 ```
 
 that puts `xoxo` in `~/.local/bin`. for somewhere else, use `make install PREFIX=/usr/local`.
